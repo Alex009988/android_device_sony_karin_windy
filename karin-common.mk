@@ -18,7 +18,7 @@
 $(call inherit-product, device/sony/kitakami-common/device-common.mk)
 
 # Power HAL's DOUBLE_TAP_TO_WAKE handler.
-$(call soong_config_set,qtipower,tap_to_wake_node,/sys/devices/virtual/input/clearpad/wakeup_gesture)
+$(call soong_config_set,qtipower,tap_to_wake_node,/sys/devices/virtual/input/maxim_sti/gesture_wakeup)
 
 # Enable the -DINTERACTION_BOOST cflag for the power HAL.
 $(call soong_config_set_bool,qtipower,interaction_boost,true)
