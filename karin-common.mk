@@ -22,7 +22,8 @@ $(call soong_config_set,qtipower,tap_to_wake_node,/sys/devices/virtual/input/max
 
 # Enable the -DINTERACTION_BOOST cflag for the power HAL.
 $(call soong_config_set_bool,qtipower,interaction_boost,true)
-# Fingerprint — FPC1145 over SPI + Sony fingerprint.msm8994.so (HAL @1.0) loaded by the LineageOS AIDL bridge service.
+# liblights-core stub: thermal-engine dlopens liblights-core.so for the
+# illumination sniffer, which is stubbed out on this device.
 PRODUCT_PACKAGES += \
     liblights-core_vendor_shim
 
